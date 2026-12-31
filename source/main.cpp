@@ -21,6 +21,7 @@ int main(void)
 	videoSetModeSub(MODE_5_2D);
 	vramSetBankA(VRAM_A_MAIN_BG_0x06000000);
 	vramSetBankB(VRAM_B_MAIN_BG_0x06020000);
+	vramSetBankC(VRAM_C_SUB_BG_0x06200000);
 
 	// enable extended palettes
 	bgExtPaletteEnable();
